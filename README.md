@@ -45,7 +45,7 @@ MiraGlow, an Indian Ayurvedic skincare brand, wanted to optimize domestic ad spe
 1. **Reallocate 30% of Domestic Paid Social Budget (₹9,000) to Paid Search:** Shift spend from low-converting broad social ads into high-intent search terms for *Kumkumadi Face Oil* and *Saffron Night Cream*.
 2. **Deploy Automated 45-Day Replenishment Email Flows:** Convert *Neem Cleanser* first-time buyers into repeat VIP customers at < ₹100 CAC.
 3. **Execute a Search- & Marketplace-Led Dubai Launch:** Avoid broad social awareness spend in the UAE in favor of high-intent Google UAE search, Noon/Amazon.ae listings, and targeted beauty creators.
-
-**Note:** *Source .pbix and raw dataset files are stored privately to protect intellectual property and are available for live walkthroughs during interviews.*
-© 2026 Md Ubed Ur Rahman. All Rights Reserved. Shared for portfolio viewing purposes only; copying, redistribution, or reuse without explicit permission is prohibited.
+   
+## 📜 License & Usage
+© 2026 **Md Ubed Ur Rahman**. All rights reserved. Shared for portfolio and recruiter evaluation purposes.
 
